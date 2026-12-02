@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.ffa711d5.css",
-    "main.js": "/static/js/main.a8097f00.js",
+    "main.js": "/static/js/main.38be3ced.js",
     "static/media/SG25_Team_Photo.JPG": "/static/media/SG25_Team_Photo.fbff4e62d441a3f2fd5f.JPG",
     "static/media/aeroPM21.JPG": "/static/media/aeroPM21.d242a25ecf4c3b760eaf.JPG",
     "static/media/WertheimPhoto.jpeg": "/static/media/WertheimPhoto.7ac824d623e6f650b37b.jpeg",
@@ -187,10 +187,10 @@
     "static/media/revicons.woff": "/static/media/revicons.e8746a624ed098489406.woff",
     "index.html": "/index.html",
     "main.ffa711d5.css.map": "/static/css/main.ffa711d5.css.map",
-    "main.a8097f00.js.map": "/static/js/main.a8097f00.js.map"
+    "main.38be3ced.js.map": "/static/js/main.38be3ced.js.map"
   },
   "entrypoints": [
     "static/css/main.ffa711d5.css",
-    "static/js/main.a8097f00.js"
+    "static/js/main.38be3ced.js"
   ]
 }
