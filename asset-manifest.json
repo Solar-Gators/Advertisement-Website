@@ -1,11 +1,11 @@
 {
   "files": {
     "main.css": "/static/css/main.20275037.css",
-    "main.js": "/static/js/main.98600943.js",
+    "main.js": "/static/js/main.22885114.js",
     "static/media/SG25_Team_Photo.JPG": "/static/media/SG25_Team_Photo.fbff4e62d441a3f2fd5f.JPG",
     "static/media/aeroPM21.JPG": "/static/media/aeroPM21.d242a25ecf4c3b760eaf.JPG",
     "static/media/WertheimPhoto.jpeg": "/static/media/WertheimPhoto.7ac824d623e6f650b37b.jpeg",
-    "static/media/fall-2026.pdf": "/static/media/fall-2026.f53e4bd95d6c222b0120.pdf",
+    "static/media/fall-2026.pdf": "/static/media/fall-2026.16aa9bf266c76d95d710.pdf",
     "static/media/SG25_Installing_Top_Body.JPG": "/static/media/SG25_Installing_Top_Body.7fcd830ea39c315da004.JPG",
     "static/media/SG25_Top_Open.JPG": "/static/media/SG25_Top_Open.dc3fc70587802f78ab70.JPG",
     "static/media/SG25_Pit_Lineup.JPG": "/static/media/SG25_Pit_Lineup.80de5658ebc74648559c.JPG",
@@ -118,7 +118,7 @@
     "static/media/Mech_CE_Austin.JPG": "/static/media/Mech_CE_Austin.9b227191cdea949e3c27.JPG",
     "static/media/BattPackLead.jpeg": "/static/media/BattPackLead.8f3a070ea0597aafdff0.jpeg",
     "static/media/MechIntegration_PM_Allison.JPG": "/static/media/MechIntegration_PM_Allison.c8fb4eddd89ac3568204.JPG",
-    "static/media/fall-2026-cover.jpg": "/static/media/fall-2026-cover.0b5e4a545404e59976ee.jpg",
+    "static/media/fall-2026-cover.jpg": "/static/media/fall-2026-cover.02de7d3e69887243e298.jpg",
     "static/media/Digikey Logo.jpg": "/static/media/Digikey Logo.65be1494ef09735d4864.jpg",
     "static/media/business20.JPG": "/static/media/business20.22bdc7e90c54477f5d79.JPG",
     "static/media/power21.JPG": "/static/media/power21.22bdc7e90c54477f5d79.JPG",
@@ -189,10 +189,10 @@
     "static/media/revicons.woff": "/static/media/revicons.e8746a624ed098489406.woff",
     "index.html": "/index.html",
     "main.20275037.css.map": "/static/css/main.20275037.css.map",
-    "main.98600943.js.map": "/static/js/main.98600943.js.map"
+    "main.22885114.js.map": "/static/js/main.22885114.js.map"
   },
   "entrypoints": [
     "static/css/main.20275037.css",
-    "static/js/main.98600943.js"
+    "static/js/main.22885114.js"
   ]
 }
