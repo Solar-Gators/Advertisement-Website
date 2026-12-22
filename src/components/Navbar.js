@@ -32,6 +32,7 @@ export default function WebsiteNavbar() {
                     <PageLink path="/cars" tag="Cars"/>
                     <PageLink path="/team" tag="Team"/>
                     <PageLink path="/sponsors" tag="Sponsors"/>
+                    <PageLink path="/newsletter" tag="Newsletter"/>
                     <PageLink path="/contact" tag="Contact"/>
                     <PageLink path="/team-apps" tag="Team Apps"/>
                 </>
