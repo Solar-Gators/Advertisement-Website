@@ -149,6 +149,7 @@ If the club has someone review website changes, send them the pull request link 
 | Sponsor logos and patrons | `src/content/assets/images/sponsor_logos/index.js` |
 | Awards on the home page | `src/content/assets/images/awards/AwardList.js` |
 | Team Apps page | `src/content/TeamAppsList.js` |
+| Newsletters | `src/content/NewsletterList.js` (PDFs are in `src/content/assets/newsletters/`) |
 | Home page (meeting times, interest form link, "Meet the Team" photos) | `src/pages/Home.js` |
 | About page text and "Our Track Record" | `src/pages/About.js` |
 | Car descriptions | `src/pages/Cars.js` (the car cards on the Home and About pages are in `src/components/CarsSection/CarsSection.js`) |
@@ -264,6 +265,16 @@ Open `src/content/assets/images/awards/AwardList.js`.
 ### Add an app to the Team Apps page
 
 Open `src/content/TeamAppsList.js`, copy one `{ ... },` block, paste it at the end of the list, and fill in `name`, `description`, and `link`. A new card appears automatically.
+
+### Add a newsletter
+
+1. Put the PDF in `src/content/assets/newsletters/`. Name it in lowercase with dashes, for example `spring-2027.pdf`, and keep it under about 15 MB. (In Canva, download it as **PDF Standard**, not PDF Print.)
+2. Open `src/content/NewsletterList.js`. At the top, add a line naming it:
+   ```js
+   import spring2027 from './assets/newsletters/spring-2027.pdf'
+   ```
+3. Copy the first `{ ... },` block, paste it at the **top** of the list, and fill in `title`, `description`, and `pdf`. The first one is shown large as the latest issue, and the others move to "Past newsletters" by themselves.
+4. Optional: for a cover picture, save the first page as a JPG in the same folder, import it the same way, and use it for `cover`. Without one, the card shows the title.
 
 ### Meeting times and the interest form
 

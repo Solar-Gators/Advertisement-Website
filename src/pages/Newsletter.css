@@ -1,0 +1,169 @@
+/* Newsletter page. The hero, intro and cards come from TeamApps.css (.ta-...); this is what's extra. */
+.nl-cover {
+    display: block;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 18px 44px rgba(5, 12, 45, 0.5);
+    aspect-ratio: 17 / 22;
+    background: var(--p-blue);
+}
+
+.nl-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.nl-cover__blank {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    height: 100%;
+    padding: 12%;
+    color: #fff;
+    font-family: var(--p-display);
+    font-weight: 800;
+    font-size: 1.6rem;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.nl-cover__blank small {
+    color: var(--p-orange);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+}
+
+/* headings on this site are centered boxes; here they line up with their text */
+.nl-page .nl-latest__title,
+.nl-page .nl-past__title,
+.nl-page .nl-past .ta-card__name {
+    display: block !important;
+}
+
+/* ---------- latest issue ---------- */
+.nl-latest {
+    display: grid;
+    grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+    gap: clamp(28px, 5vw, 72px);
+    align-items: center;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.nl-latest .nl-cover {
+    transition: transform 0.3s ease;
+}
+
+.nl-latest .nl-cover:hover {
+    transform: translateY(-6px);
+}
+
+.nl-page a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
+.nl-page .nl-tag {
+    margin: 0 0 10px !important;
+    color: #ff7a4d !important;
+    text-align: left !important;
+    font-family: var(--p-mono);
+    font-size: 0.85rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+}
+
+.nl-page .nl-latest__title {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+    color: #fff !important;
+    text-align: left !important;
+    font-family: var(--p-display);
+    font-weight: 800;
+    font-size: clamp(1.9rem, 4.2vw, 3.2rem);
+    line-height: 1.1;
+}
+
+.nl-page .nl-latest__blurb {
+    margin: 18px 0 0 !important;
+    max-width: 56ch;
+    color: #e6ebff !important;
+    text-align: left !important;
+    font-size: clamp(1rem, 1.3vw, 1.15rem);
+    line-height: 1.75;
+}
+
+.nl-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.nl-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0 28px;
+    border: 2px solid rgba(255, 255, 255, 0.55);
+    border-radius: 40px;
+    color: #fff !important;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.nl-btn:hover {
+    border-color: #fff;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.nl-btn--main {
+    border-color: #d93a0e;
+    background: #d93a0e;
+}
+
+.nl-btn--main:hover {
+    border-color: #b92f09;
+    background: #b92f09;
+}
+
+/* ---------- past newsletters ---------- */
+.nl-page .nl-past__title {
+    max-width: 1180px;
+    margin: clamp(64px, 9vw, 110px) auto 28px !important;
+    padding: 0 !important;
+    color: #fff !important;
+    text-align: left !important;
+    font-family: var(--p-display);
+    font-weight: 800;
+    font-size: clamp(1.3rem, 2.4vw, 1.9rem);
+}
+
+.nl-past .nl-cover {
+    position: relative;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 720px) {
+    .nl-latest {
+        grid-template-columns: 1fr;
+    }
+
+    .nl-latest .nl-cover {
+        width: min(100%, 320px);
+        margin: 0 auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nl-latest .nl-cover,
+    .nl-btn {
+        transition: none;
+    }
+}

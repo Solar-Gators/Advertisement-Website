@@ -12,6 +12,7 @@ import Cars from './pages/Cars'
 import Donate from './pages/Donate'
 import Contact from './pages/Contact'
 import TeamApps from './pages/TeamApps'
+import Newsletter from './pages/Newsletter'
 import NotFound from './pages/NotFound'
 
 import ReactGA from 'react-ga'
@@ -50,6 +51,7 @@ function App() {
           <Route exact path="/donate" component={Donate} />
           <Route exact path="/contact" component={Contact} />
           <Route exact path="/team-apps" component={TeamApps} />
+          <Route exact path="/newsletter" component={Newsletter} />
 
           {/* 404 page */}
           <Route path="*" component={NotFound} /> 

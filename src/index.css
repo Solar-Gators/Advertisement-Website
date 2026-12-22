@@ -281,3 +281,50 @@ html body #root .navbar .dropdown-menu .dropdown-item:focus {
     color: #fa4616 !important;
     background-color: rgba(0, 0, 0, 0.05) !important;
 }
+
+/* ---------- tablets and small laptops: tighten the menu so every tab and
+   the Sponsor Us button fit on one line ---------- */
+@media screen and (min-width: 426px) and (max-width: 1199px) {
+    html body #root .navbar {
+        padding-left: 12px !important;
+        padding-right: 12px !important;
+    }
+
+    html body #root .navbar .navbar-brand {
+        margin: 0 clamp(4px, 1.2vw, 14px) 0 0 !important;
+    }
+
+    html body #root .navbar .navbar-nav {
+        gap: 0 !important;
+    }
+
+    html body #root .navbar .nav-link {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding-left: clamp(3px, 0.8vw, 10px) !important;
+        padding-right: clamp(3px, 0.8vw, 10px) !important;
+        font-size: clamp(0.72rem, 1.5vw, 1rem) !important;
+        letter-spacing: 0 !important;
+        white-space: nowrap;
+    }
+
+    html body #root .navbar .navbar-collapse > div:last-child {
+        margin-right: 0 !important;
+    }
+
+    html body #root .navbar #nav-btn {
+        left: 0;
+        width: clamp(92px, 13vw, 140px);
+        height: 42px;
+        font-size: clamp(0.72rem, 1.5vw, 1rem);
+        white-space: nowrap;
+    }
+}
+
+@media screen and (min-width: 426px) and (max-width: 899px) {
+    html body #root .navbar #nav-logo img {
+        width: auto !important;
+        max-width: 84px !important;
+        height: auto !important;
+    }
+}
