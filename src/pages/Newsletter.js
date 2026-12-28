@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react'
 import {NewsletterList} from "../content/NewsletterList";
+import {NewsList} from "../content/NewsList";
 import '../content/styles/Newsletter.scss'
 import './TeamApps.css'
 import './Newsletter.css'
@@ -36,6 +37,18 @@ function PastIssue({title, description, pdf, cover, index}) {
     return (
         <a className="ta-card nl-past" href={pdf} target="_blank" rel="noopener noreferrer" style={{ '--i': index }}>
             <span className="nl-cover"><Cover title={title} cover={cover} /></span>
+            <h3 className="ta-card__name">{title}</h3>
+            <p className="ta-card__text">{description}</p>
+            <span className="ta-card__open">Read <i aria-hidden="true">↗</i></span>
+        </a>
+    )
+}
+
+// an article about the team on another website
+function NewsCard({title, source, description, link, index}) {
+    return (
+        <a className="ta-card nl-news" href={link} target="_blank" rel="noopener noreferrer" style={{ '--i': index }}>
+            <p className="nl-tag">{source}</p>
             <h3 className="ta-card__name">{title}</h3>
             <p className="ta-card__text">{description}</p>
             <span className="ta-card__open">Read <i aria-hidden="true">↗</i></span>
@@ -120,6 +133,16 @@ export default function Newsletter() {
                         <h2 className="nl-past__title">Past newsletters</h2>
                         <div className="ta-grid">
                             {past.map((n, i) => <PastIssue key={n.title} {...n} index={i} />)}
+                        </div>
+                    </>
+                )}
+
+                {/* ---------- Articles about us - to add one, edit src/content/NewsList.js ---------- */}
+                {NewsList.length > 0 && (
+                    <>
+                        <h2 className="nl-past__title">In the news</h2>
+                        <div className="ta-grid">
+                            {NewsList.map((n, i) => <NewsCard key={n.link} {...n} index={i} />)}
                         </div>
                     </>
                 )}

@@ -39,7 +39,8 @@
 /* headings on this site are centered boxes; here they line up with their text */
 .nl-page .nl-latest__title,
 .nl-page .nl-past__title,
-.nl-page .nl-past .ta-card__name {
+.nl-page .nl-past .ta-card__name,
+.nl-page .nl-news .ta-card__name {
     display: block !important;
 }
 
