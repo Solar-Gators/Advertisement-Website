@@ -150,6 +150,7 @@ If the club has someone review website changes, send them the pull request link 
 | Awards on the home page | `src/content/assets/images/awards/AwardList.js` |
 | Team Apps page | `src/content/TeamAppsList.js` |
 | Newsletters | `src/content/NewsletterList.js` (PDFs are in `src/content/assets/newsletters/`) |
+| News articles about us (on the Newsletter page) | `src/content/NewsList.js` |
 | Home page (meeting times, interest form link, "Meet the Team" photos) | `src/pages/Home.js` |
 | About page text and "Our Track Record" | `src/pages/About.js` |
 | Car descriptions | `src/pages/Cars.js` (the car cards on the Home and About pages are in `src/components/CarsSection/CarsSection.js`) |
@@ -275,6 +276,10 @@ Open `src/content/TeamAppsList.js`, copy one `{ ... },` block, paste it at the e
    ```
 3. Copy the first `{ ... },` block, paste it at the **top** of the list, and fill in `title`, `description`, and `pdf`. The first one is shown large as the latest issue, and the others move to "Past newsletters" by themselves.
 4. Optional: for a cover picture, save the first page as a JPG in the same folder, import it the same way, and use it for `cover`. Without one, the card shows the title.
+
+### Add a news article about us
+
+Open `src/content/NewsList.js`, copy one `{ ... },` block, paste it at the **top** of the list, and fill in `title`, `source`, `description`, and `link`. It appears under "In the news" on the Newsletter page.
 
 ### Meeting times and the interest form
 
